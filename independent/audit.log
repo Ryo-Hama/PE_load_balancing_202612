@@ -1,0 +1,4 @@
+PASS graph checks, 235 tables, 30 upper witnesses, 23 intervals
+PASS 117 universal, 810 placement-specific, 18 x 20000 sample interval minima
+PASS H40/H96 matching and separation
+PASS switched-edge family, d=1,2,3,4,5,10,25
