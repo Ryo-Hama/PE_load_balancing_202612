@@ -1,0 +1,5 @@
+N,graph,edges,mutual,distinct,overlap0,overlap1,overlap2,overlap3,overlap4,redundancy
+40,A,160,0,160,620,40,40,40,40,400
+40,B,160,0,160,380,400,0,0,0,0
+96,A,384,0,384,4176,96,96,96,96,960
+96,B,384,0,384,3600,960,0,0,0,0
