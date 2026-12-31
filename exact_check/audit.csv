@@ -1,0 +1,8 @@
+file,rows,checked_fields,max_abs_error
+capacity,11,11,0.0
+guard,117,468,0.0
+placements,36,144,5e-11
+response,324,2916,5e-11
+differences,324,3564,5e-11
+window,135,810,0.0
+cycles,2430,24300,5e-11

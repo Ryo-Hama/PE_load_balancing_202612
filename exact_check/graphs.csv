@@ -1,0 +1,6 @@
+n,unlabeled,all,feasible,min_d,min_messages,min_overlap,cover_but_infeasible
+1,1,1,1,0,0,0,0
+2,3,4,4,0,0,0,0
+3,16,64,63,1,1,0,0
+4,218,4096,3853,1,2,0,128
+5,9608,1048576,895884,2,4,1,113462
