@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the archived version used. Programs are licensed under MIT. Data and documentation are licensed under CC BY 4.0."
+type: software
+title: "Who Should Share Information with Whom? Performance Limits of Distributed Load Balancing under Incomplete Observation — Reproduction code and data"
+authors:
+  - family-names: Hamamoto
+    given-names: Ryo
+version: "16.0.0"
+repository-code: "https://github.com/Ryo-Hama/PE_load_balancing_202612"
+abstract: "Reproducible computations for routing jobs to two servers under incomplete observation. The collection includes exact certificates for directed information sharing, observation overlap, communication budgets and response time, with independent verification programs and synthetic inputs."
+keywords:
+  - distributed load balancing
+  - incomplete observation
+  - information sharing
+  - computer-assisted proof
+license: MIT
+license-url: "https://github.com/Ryo-Hama/PE_load_balancing_202612/blob/main/LICENSE"
+references:
+  - type: data
+    title: "Distributed load balancing under incomplete observation — Numerical data and documentation"
+    authors:
+      - family-names: Hamamoto
+        given-names: Ryo
+    version: "16.0.0"
+    url: "https://github.com/Ryo-Hama/PE_load_balancing_202612"
+    license: CC-BY-4.0
+    license-url: "https://creativecommons.org/licenses/by/4.0/"
